@@ -5,7 +5,11 @@
 
 Your FPS as one big number. Not much else.
 
+[![Latest release](https://img.shields.io/github/v/release/Xenyph/JustFPS?label=download&color=48E070)](https://github.com/Xenyph/JustFPS/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Xenyph/JustFPS/total?color=48E070)](https://github.com/Xenyph/JustFPS/releases)
 [![License: MIT + No AI](https://img.shields.io/badge/license-MIT%20%2B%20No%20AI-orange)](LICENSE)
+
+### [⬇ Download the latest version](https://github.com/Xenyph/JustFPS/releases/latest)
 
 <img src="assets/screenshot.png" width="620" alt="The JustFPS settings window next to the overlay, with example numbers">
 </div>
