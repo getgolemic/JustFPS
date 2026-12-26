@@ -21,12 +21,13 @@ if ($Test -or $Previews) {
 }
 
 if ($Zip) {
-    # Only these two files go in, never the settings.ini of whoever builds it
+    # Only these files go in, never the settings.ini of whoever builds it
     $version = ([version](Get-Item "$PSScriptRoot\JustFPS.exe").VersionInfo.FileVersion).ToString(3)
     $stage = "$out\zip\JustFPS"
     New-Item -ItemType Directory -Force $stage, "$PSScriptRoot\release" | Out-Null
     Copy-Item "$PSScriptRoot\JustFPS.exe" $stage -Force
     Copy-Item "$PSScriptRoot\assets\portable-readme.txt" "$stage\README.txt" -Force
+    Copy-Item "$PSScriptRoot\LICENSE" "$stage\LICENSE.txt" -Force
     $file = "$PSScriptRoot\release\JustFPS-$version-portable.zip"
     Compress-Archive -Path $stage -DestinationPath $file -Force
     "Made $file"

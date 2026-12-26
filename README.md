@@ -5,6 +5,8 @@
 
 Your FPS as one big number. Not much else.
 
+[![License: MIT + No AI](https://img.shields.io/badge/license-MIT%20%2B%20No%20AI-orange)](LICENSE)
+
 <img src="assets/screenshot.png" width="620" alt="The JustFPS settings window next to the overlay, with example numbers">
 </div>
 
@@ -45,3 +47,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -Test
 ```
 
 This uses the C# compiler included in Windows, so there is no SDK to install. It writes `JustFPS.exe` in this folder, then runs the tests, which open small off-screen windows for a few seconds. Use `-Zip` to make the portable download.
+
+## License
+
+[MIT + No AI](LICENSE): you can use, change, share and even sell it like with MIT, but nobody can use it to train or improve AI models, or put it in AI datasets. Using it with your own tools (AI editors included) is fine.
