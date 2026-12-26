@@ -1,0 +1,7 @@
+# Built files (the ZIP goes on the Releases page instead)
+/build/
+/release/
+*.exe
+
+# Personal settings, created next to the app
+settings.ini
