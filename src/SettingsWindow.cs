@@ -102,6 +102,14 @@ namespace JustFps
             root.Children.Add(top);
             root.Children.Add(apps);
             root.Children.Add(status);
+            var tip = new TextBlock
+            {
+                Text = "Play in borderless. Fullscreen can hide the number.",
+                TextWrapping = TextWrapping.Wrap,
+                Margin = new Thickness(0, 4, 0, 0)
+            };
+            tip.SetResourceReference(TextBlock.ForegroundProperty, "Muted");
+            root.Children.Add(tip);
             root.Children.Add(restart);
             apps.DropDownOpened += delegate { FillApps(); };
             apps.SelectionChanged += delegate
