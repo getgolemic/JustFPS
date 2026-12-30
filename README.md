@@ -3,55 +3,51 @@
 
 # JustFPS
 
-Your FPS as one big number. Not much else.
+A simple FPS counter for Windows. It's just a big number on your screen.
 
-[![Latest release](https://img.shields.io/github/v/release/Xenyph/JustFPS?label=download&color=48E070)](https://github.com/Xenyph/JustFPS/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Xenyph/JustFPS/total?color=48E070)](https://github.com/Xenyph/JustFPS/releases)
+[![Latest release](https://img.shields.io/github/v/release/getgolemic/JustFPS?label=download&color=48E070)](https://github.com/getgolemic/JustFPS/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/getgolemic/JustFPS/total?color=48E070)](https://github.com/getgolemic/JustFPS/releases)
 [![License: MIT + No AI](https://img.shields.io/badge/license-MIT%20%2B%20No%20AI-orange)](LICENSE)
 
-### [⬇ Download the latest version](https://github.com/Xenyph/JustFPS/releases/latest)
+### [Download the latest version](https://github.com/getgolemic/JustFPS/releases/latest)
 
 <img src="assets/screenshot.png" width="620" alt="The JustFPS settings window next to the overlay, with example numbers">
 </div>
 
-## What it does
+I wanted an FPS counter with a number I can actually read and almost nothing to set up, so that's all this is. You don't need RivaTuner or anything else running with it.
 
-- Shows the FPS of the app on top, or of one app you pick from a list.
-- Colors the number from red to orange to green, based on your screen's refresh rate. You can also pick your own color.
-- Can also show the average, 1% low, 1% high and a graph.
-- Sits in one of six places on the screen, in the size and font you like.
-- Shows or hides with a shortcut you choose.
+The number goes from red to orange to green depending on your FPS and your screen's refresh rate, or you can pick your own color. You choose the size, the font and where it sits on the screen, and you can set a shortcut to hide it. If you want a bit more, you can turn on the average, 1% low, 1% high and a small graph.
 
-It works on its own: no RivaTuner and nothing else to install.
+By default it follows whatever app is on top. You can also pick one app from a list, kinda like window capture in OBS.
 
-## Get started
+## How to use it
 
-1. Download the portable ZIP from the [Releases page](../../releases/latest).
-2. Extract it anywhere you like, then open `JustFPS.exe` and choose your settings.
-3. Run your game in **borderless** or **windowed** mode. Exclusive fullscreen hides the overlay.
+Download the ZIP, extract it wherever you want and open `JustFPS.exe`. There's no installer. To remove it, exit the app and delete the folder.
 
-There is no installer. Your settings are saved next to the exe, so you can move the folder, or delete it to remove the app.
+**Play in borderless or windowed.** The number won't show in exclusive fullscreen.
 
-Closing the window keeps the overlay running. Use the icon next to the clock to open the settings or exit.
+If you close the window, the overlay keeps running. Click the icon next to the clock to open it again or to exit.
 
-You need 64-bit Windows 10 or 11. Windows only lets administrators and members of the "Performance Log Users" group measure FPS this way, so the app may offer to restart as administrator. The exe is not signed, so Windows may warn about an unknown publisher.
+Windows might say the publisher is unknown, that's because the app isn't signed. It can also ask to restart as administrator, since Windows doesn't let every account read FPS. If you run it as admin, keep the folder somewhere other people on your PC can't change it.
 
-## Good to know
+It needs 64-bit Windows 10 or 11.
 
-- **How it measures:** it counts the frame events Windows reports. The number updates about twice a second and covers the last second. The average, 1% low and 1% high cover the last minute.
-- **What has been tested:** DirectX 11 and OpenGL test windows, on Windows 11. DirectX 12 and Vulkan have not been tested yet.
-- **Privacy:** it makes no internet connections and only saves `settings.ini` next to the exe.
-- **Anti-cheat:** it loads nothing into games and never opens their process, but it has not been tested with anti-cheat systems. If you are unsure, close it before playing a protected game.
-- **Safety:** keep the exe in a folder only you can change, above all if you run it as administrator.
+## Does it work with my game?
 
-## Build it yourself
+So far it's been tested on Windows 11 with DirectX 11 and OpenGL. I haven't tested DirectX 12 or Vulkan yet, so if you try one, [tell me how it goes](https://github.com/getgolemic/JustFPS/issues).
+
+It doesn't inject anything into your game, it only reads the frame info Windows already gives. But I haven't tested it with anti-cheats, so if you're not sure, close it before you play.
+
+It never goes online. Your settings stay in `settings.ini`, next to the exe.
+
+## Building it
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File build.ps1 -Test
 ```
 
-This uses the C# compiler included in Windows, so there is no SDK to install. It writes `JustFPS.exe` in this folder, then runs the tests, which open small off-screen windows for a few seconds. Use `-Zip` to make the portable download.
+You don't need to install an SDK, it uses the C# compiler that comes with Windows. `-Test` runs the tests after the build and `-Zip` makes the portable ZIP.
 
 ## License
 
-[MIT + No AI](LICENSE): you can use, change, share and even sell it like with MIT, but nobody can use it to train or improve AI models, or put it in AI datasets. Using it with your own tools (AI editors included) is fine.
+[MIT + No AI](LICENSE). You can use it, change it, share it and even sell it, but you can't use it to train AI or put it in AI datasets. Using it with your own tools, AI editors included, is fine.
